@@ -1,0 +1,195 @@
+.checklist-container {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+}
+
+.checklist-header {
+  margin-bottom: 25px;
+}
+
+.checklist-header h2 {
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.checklist-header p {
+  color: #666;
+  font-size: 14px;
+}
+
+.shift-selector {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.shift-btn {
+  padding: 10px 16px;
+  border: 2px solid #ddd;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  color: #333;
+}
+
+.shift-btn:hover {
+  border-color: #667eea;
+  background: #f0f4ff;
+}
+
+.shift-btn.active {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+.checklist-progress {
+  margin-bottom: 25px;
+}
+
+.progress-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.progress-info span {
+  font-weight: 500;
+  color: #333;
+}
+
+.progress-bar-large {
+  width: 100%;
+  height: 12px;
+  background-color: #e0e0e0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.progress-fill-large {
+  height: 100%;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  transition: width 0.5s ease;
+}
+
+.tasks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.task-item {
+  display: flex;
+  gap: 15px;
+  padding: 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  background: #fafafa;
+}
+
+.task-item:hover {
+  border-color: #667eea;
+  background: #f0f4ff;
+}
+
+.task-item.completed {
+  opacity: 0.7;
+  background: #f0fdf4;
+}
+
+.task-item.status-ontime.completed {
+  border-color: #22c55e;
+}
+
+.task-item.status-late.completed {
+  border-color: #ef4444;
+  background: #fef2f2;
+}
+
+.task-checkbox {
+  display: flex;
+  align-items: flex-start;
+  position: relative;
+}
+
+.task-checkbox input {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: #667eea;
+}
+
+.task-checkbox label {
+  position: absolute;
+  cursor: pointer;
+}
+
+.task-details {
+  flex: 1;
+}
+
+.task-details h4 {
+  margin-bottom: 5px;
+  color: #333;
+  font-size: 16px;
+}
+
+.task-description {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.task-meta {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.due-time {
+  background: #f0f0f0;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #666;
+}
+
+.completion-badge {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+.completion-badge.ontime {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.completion-badge.late {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.empty-tasks {
+  text-align: center;
+  padding: 40px;
+  color: #999;
+}
+
+@media (max-width: 768px) {
+  .shift-selector {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .task-item {
+    flex-wrap: wrap;
+  }
+}
